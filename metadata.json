@@ -1,0 +1,5 @@
+{
+  "name": "Blossom Taiwan - Premium Florist & Lifestyle",
+  "description": "A fully functional e-commerce platform for a Taiwan-based startup, featuring i18n support, Stripe-integrated checkout flow, seasonal inventory management, and GDPR-compliant user accounts.",
+  "requestFramePermissions": []
+}

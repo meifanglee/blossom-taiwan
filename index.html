@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blossom Taiwan</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: "#5D7052", // Sage Green
+              secondary: "#F3E9D2", // Cream
+              accent: "#CCA43B", // Gold
+              dark: "#2C3E50",
+              light: "#F9FAFB",
+            },
+            fontFamily: {
+              sans: ["Helvetica Neue", "Arial", "sans-serif"],
+              serif: ["Georgia", "serif"],
+            },
+          },
+        },
+      };
+    </script>
+    <script type="importmap">
+      {
+        "imports": {
+          "react": "https://aistudiocdn.com/react@^19.2.3",
+          "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.3/",
+          "react/": "https://aistudiocdn.com/react@^19.2.3/",
+          "react-router-dom": "https://aistudiocdn.com/react-router-dom@^7.10.1",
+          "lucide-react": "https://aistudiocdn.com/lucide-react@^0.561.0"
+        }
+      }
+    </script>
+  </head>
+  <body class="bg-light text-dark antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/index.tsx"></script>
+  </body>
+</html>
